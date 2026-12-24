@@ -1,0 +1,8 @@
+# EigenOrbit LLC on GitHub
+
+> The public research data and code of EigenOrbit LLC, a games and software company in Texas. Researcher to cite: Aaron Kaphle.
+
+- [This page as text](https://eigenorbitllc.github.io/index.md)
+- [The repository](https://github.com/EigenOrbitLLC/research)
+- [Notes for agents](https://github.com/EigenOrbitLLC/research/blob/main/AGENTS.md)
+- [Everything about the company](https://eigenorbit.ai/llms.txt)
