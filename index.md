@@ -6,7 +6,7 @@ The work is AI-assisted, and none of it has been peer reviewed. Run the commands
 
 ## KIC 4649469: Planet candidate
 
-A star that gets about 1 percent dimmer every 4.57 days. We found it with our own search, and as far as we know we were the first to put it forward as a planet candidate. Adam Betka’s automated survey had logged the signal earlier and left it unresolved. It is not confirmed.
+A star that gets about 1 percent dimmer every 4.57 days. We found it with our own search, studied this one star down to Kepler’s raw pixels, and as far as we know were the first to put it forward as a planet candidate. Adam Betka’s automated survey had logged the signal earlier and put it on hold. It is not confirmed.
 
 - Needs Python, NumPy, Astropy and two public Kepler files
 - Data and code: https://github.com/EigenOrbitLLC/research/blob/main/kic-4649469/README.md
