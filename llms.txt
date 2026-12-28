@@ -6,3 +6,7 @@
 - [The repository](https://github.com/EigenOrbitLLC/research)
 - [Notes for agents](https://github.com/EigenOrbitLLC/research/blob/main/AGENTS.md)
 - [Everything about the company](https://eigenorbit.ai/llms.txt)
+- [Three Kepler candidates](https://eigenorbit.ai/research/kepler-three-candidates/) · https://doi.org/10.5281/zenodo.25705750 · [Code](https://github.com/EigenOrbitLLC/research/blob/main/kepler-three-candidates/README.md)
+- [KIC 4649469 update](https://doi.org/10.5281/zenodo.25622458) · The object remains a planet candidate.
+- [Juneli](https://eigenorbit.ai/software/nepali-voice/) · https://doi.org/10.5281/zenodo.25626391 · [Try the voice](https://juneli.eigenorbit.ai/) · [Model source](https://github.com/EigenOrbitLLC/nepali-voice)
+- [Research citations](https://eigenorbitllc.github.io/#cite) · Aaron Kaphle and EigenOrbit LLC. The paper on Juneli credits Aaron Kaphle alone.

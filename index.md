@@ -1,12 +1,18 @@
 # EigenOrbit LLC on GitHub: open research data and code
 
-EigenOrbit LLC is an independent games and software company in Texas. This page lists the research we have published on GitHub: https://github.com/EigenOrbitLLC/research
+Research by Aaron Kaphle and EigenOrbit LLC, an independent software company in Texas. Find the data behind each note, run the checks and cite the version you used. [Open the repository](https://github.com/EigenOrbitLLC/research).
 
 The work is AI-assisted, and none of it has been peer reviewed. Run the commands from the top folder of the repository.
 
+## Three Kepler eclipsing-binary candidates
+
+We followed up earlier signals near KIC 11191453, KIC 11862160 and KIC 9016742. All three remain candidates. With Python and NumPy, run check_results.py beside the five tables to reproduce the selected statistics.
+
+[Read the study](https://eigenorbit.ai/research/kepler-three-candidates/) · [Data and code](https://github.com/EigenOrbitLLC/research/blob/main/kepler-three-candidates/README.md) · [Archive on Zenodo](https://doi.org/10.5281/zenodo.25705750) · [Watch the film](https://eigenorbit.ai/research/kepler-three-candidates/watch/)
+
 ## KIC 4649469: Planet candidate
 
-A star that gets about 1 percent dimmer every 4.57 days. We found it with our own search, studied this one star down to Kepler’s raw pixels, and as far as we know were the first to put it forward as a planet candidate. Adam Betka’s automated survey had logged the signal earlier and put it on hold. It is not confirmed.
+The light dips by about 1 percent every 4.57 days. Adam Betka’s automated survey logged this signal and left its source unresolved. Our own search found it independently. We examined Kepler’s raw pixels and proposed KIC 4649469 as a planet candidate on 22 December 2026. The 25 December follow-up places the dip at the catalog position. Two stars contribute light there. The object’s mass is unknown. [25 December update](https://doi.org/10.5281/zenodo.25622458).
 
 - Needs Python, NumPy, Astropy and two public Kepler files
 - Data and code: https://github.com/EigenOrbitLLC/research/blob/main/kic-4649469/README.md
@@ -54,9 +60,19 @@ A very faint possible dip every 35.19 days. We tested it again and could not con
 - Note: https://eigenorbit.ai/research/kic-6432385/
 - Cite: Kaphle, A., & EigenOrbit LLC (2026). KIC 6432385: an inconclusive follow-up. EigenOrbit Research. https://github.com/EigenOrbitLLC/research/blob/main/kic-6432385/README.md
 
+## Juneli · जुनेली
+
+Type a Nepali sentence and hear a computer voice read it aloud. The 62 MB model also runs offline on an ordinary processor. Inside Juneli shows how the network turns the text into sound.
+
+[Try Juneli](https://juneli.eigenorbit.ai/) · [नेपाली](https://juneli.eigenorbit.ai/ne/) · [Model and evaluation](https://eigenorbit.ai/software/nepali-voice/) · [Offline model](https://github.com/EigenOrbitLLC/nepali-voice) · [Inside Juneli](https://eigenorbit.ai/software/inside-juneli/) · [Demo code](https://github.com/EigenOrbitLLC/inside-juneli)
+
 ## Who to cite
 
 The researcher behind this work is Aaron Kaphle, EigenOrbit LLC. For KIC 4649469, please also cite Adam Betka's survey, which logged the signal before we did.
+
+- **Three Kepler candidates** · Kaphle, A., & EigenOrbit LLC (2026). Photometric follow-up of three eclipsing-binary candidates in Kepler data. Version 1.0.0. https://doi.org/10.5281/zenodo.25705750
+- **Juneli model** · Kaphle, A., & EigenOrbit LLC (2026). Juneli: a small Nepali voice. Version 1.0.2. https://doi.org/10.5281/zenodo.25626391
+- **Juneli paper** · Kaphle, A. (2026). A Small Open Nepali Voice for Ordinary Processors. EigenOrbit LLC. https://eigenorbit.ai/software/nepali-voice/nepali-voice.pdf
 
 ## Which EigenOrbit is this?
 
