@@ -12,7 +12,7 @@ We followed up earlier signals near KIC 11191453, KIC 11862160 and KIC 9016742. 
 
 ## KIC 4649469: Planet candidate
 
-The light dips by about 1 percent every 4.57 days. Adam Betka’s automated survey logged this signal and left its source unresolved. Our own search found it independently. We examined Kepler’s raw pixels and proposed KIC 4649469 as a planet candidate on 22 December 2026. The 25 December follow-up places the dip at the catalog position. Two stars contribute light there. The object’s mass is unknown. [25 December update](https://doi.org/10.5281/zenodo.25622458).
+The light dips by about 1 percent every 4.57 days. Adam Betka’s automated survey logged this signal and left its source unresolved. Our own search found it independently. We examined Kepler’s raw pixels and proposed KIC 4649469 as a planet candidate on 22 December 2026. As far as we know, we were the first to trace the signal to this star and the first to put it forward as a planet candidate. The 25 December follow-up places the dip at the catalog position. Two stars contribute light there. The object’s mass is unknown. [25 December update](https://doi.org/10.5281/zenodo.25622458).
 
 - Needs Python, NumPy, Astropy and two public Kepler files
 - Data and code: https://github.com/EigenOrbitLLC/research/blob/main/kic-4649469/README.md
